@@ -76,7 +76,7 @@ footer{margin-top:34px; font-size:.75rem; color:var(--muted)}
 <body>
 <header>
   <h1><span class="tk">宅建</span> × <span class="gs">行政書士</span> 無料学習リンク集</h1>
-  <p class="sub">全て無料で使えるサイト。歩きながらは一問一答系、机では年度別過去問を。</p>
+  <p class="sub">2027年度試験対応。全て無料で使えるサイト。歩きながらは一問一答系、机では年度別過去問を。</p>
   <div class="countdown">
     <div class="cd-tk">宅建まで<b id="cd-takken">--</b>日</div>
     <div class="cd-gs">行政書士まで<b id="cd-gyosei">--</b>日</div>
@@ -88,13 +88,13 @@ footer{margin-top:34px; font-size:.75rem; color:var(--muted)}
   <ul>
     <li><a href="https://takken-siken.com/kakomon.php" target="_blank" rel="noopener">
       <span class="name">宅建試験 過去問道場<span class="tag app">スキマ時間◎</span></span>
-      <span class="desc">26年分・法改正対応済。分野別/一問一答/模試作成。メインのアウトプット用</span></a></li>
+      <span class="desc">法改正対応済。分野別/一問一答/模試作成。メインのアウトプット用</span></a></li>
     <li><a href="https://takken-siken.com/kakomon-free-pdf.html" target="_blank" rel="noopener">
       <span class="name">過去問道場 無料PDF</span>
       <span class="desc">法改正対応済の過去問PDF。印刷して年度別演習に</span></a></li>
     <li><a href="https://kakomonn.com/takken" target="_blank" rel="noopener">
       <span class="name">過去問ドットコム(宅建)</span>
-      <span class="desc">H20〜R7の解説付き過去問。誤答のみ再出題機能あり</span></a></li>
+      <span class="desc">H20以降の解説付き過去問。誤答のみ再出題機能あり</span></a></li>
     <li><a href="https://www.retio.or.jp/exam/past_ques_ans/other/" target="_blank" rel="noopener">
       <span class="name">不動産適正取引推進機構(RETIO)<span class="tag official">公式</span></span>
       <span class="desc">試験実施団体。過去問原本と正解番号。解説なし・出題当時の法令</span></a></li>
@@ -115,7 +115,7 @@ footer{margin-top:34px; font-size:.75rem; color:var(--muted)}
       <span class="desc">3,000問超・解説が丁寧。無料範囲だけでも演習量は十分</span></a></li>
     <li><a href="https://kakomonn.com/gyouseishoshi" target="_blank" rel="noopener">
       <span class="name">過去問ドットコム(行政書士)</span>
-      <span class="desc">H25〜R7の解説付き過去問。正誤履歴の保存可</span></a></li>
+      <span class="desc">H25以降の解説付き過去問。正誤履歴の保存可</span></a></li>
     <li><a href="https://kakomonkobou.com/" target="_blank" rel="noopener">
       <span class="name">過去問工房</span>
       <span class="desc">行政書士・宅建・司法書士の肢別一問一答。5択を1肢ずつ分解済</span></a></li>
@@ -127,7 +127,7 @@ footer{margin-top:34px; font-size:.75rem; color:var(--muted)}
       <span class="desc">科目別の無料Webテキスト。肢別で間違えた論点の確認用</span></a></li>
     <li><a href="https://gyosei-shiken.or.jp/doc/exam/index.html" target="_blank" rel="noopener">
       <span class="name">行政書士試験研究センター<span class="tag official">公式</span></span>
-      <span class="desc">試験実施団体。過去問原本と正解、受験申込(2026年は7/21〜8/24)</span></a></li>
+      <span class="desc">試験実施団体。過去問原本と正解、受験申込(例年7月下旬〜8月下旬。2027年の日程は要確認)</span></a></li>
   </ul>
 </section>
 
@@ -152,9 +152,9 @@ footer{margin-top:34px; font-size:.75rem; color:var(--muted)}
 
 <script>
 (function(){
-  // 2026年度の試験日(例年ベース: 宅建=10月第3日曜, 行政書士=11月第2日曜)
-  const takken = new Date(2026, 9, 18);
-  const gyosei = new Date(2026, 10, 8);
+  // 2027年度の試験日(例年ベース: 宅建=10月第3日曜, 行政書士=11月第2日曜)。公式発表後に要確認
+  const takken = new Date(2027, 9, 17);
+  const gyosei = new Date(2027, 10, 14);
   const today = new Date(); today.setHours(0,0,0,0);
   const d = (t) => Math.max(0, Math.round((t - today) / 86400000));
   document.getElementById('cd-takken').textContent = d(takken);
